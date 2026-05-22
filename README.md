@@ -1,2 +1,2 @@
 # kv
-distributed KV server
+TEST distributed KV server
